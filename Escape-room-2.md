@@ -3,13 +3,13 @@
 Petit bâtiment
 
 ## Matériel
-pc + serveur
-Coffre à cadenas
-Coffre à code
-Matos FPV
-Talkies
-Puzzle
-Cadenas à code x2
+* pc + serveur
+* Coffre à cadenas
+* Coffre à code
+* Matos FPV
+* Talkies
+* Puzzle
+* Cadenas à code x2
 
 # Déroulement
 ### 1: Wifi
