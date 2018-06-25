@@ -11,7 +11,7 @@ Talkies
 Puzzle
 Cadenas à code x2
 
-#Déroulement
+# Déroulement
 1. : Wifi
 Les participants sont enfermés dans une pièce où l'adresse IP d'un serveur est visible. Il doivent trouver le code du wifi afin de s'y connecter et accéder au serveur.
 
@@ -24,6 +24,3 @@ Une fois ouvert, le coffre électronique donne un code en morse qui permettra d'
 4. : FPV
 Un des participants se retrouve avec les yeux bandés et un casque sur la tête. Il doit entrer dans une pièce plongée dans le noir afin de résoudre un puzzle. Les autres participants peuvent l'aider à distance grâce à un talkie.
 
-5:
-6:
-7:
